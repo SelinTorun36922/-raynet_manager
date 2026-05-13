@@ -1,0 +1,34 @@
+quest1
+___________________________________________________________________
+SELECT * FROM Applications WHERE category == "Development"
+___________________________________________________________________
+
+
+quest2
+___________________________________________________________________
+SELECT * FROM Vendors ORDER by country ASC
+___________________________________________________________________
+
+
+quest3
+___________________________________________________________________
+SELECT Applications.app_name,Vendors.vendor_name
+FROM Applications
+INNER JOIN vendors on Applications.vendor_id=Vendors.vendor_id
+___________________________________________________________________
+
+
+quest4
+___________________________________________________________________
+SELECT Applications.app_name 
+FROM Applications INNER JOIN Licenses on Applications.app_id = Licenses.app_id
+Where Licenses.is_active
+___________________________________________________________________
+
+
+quest5
+___________________________________________________________________
+Update Vendors
+set country="Germany"
+WHERE vendor_name = "Docker Inc"
+__________________________________
